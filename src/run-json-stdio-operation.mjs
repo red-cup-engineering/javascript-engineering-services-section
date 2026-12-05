@@ -1,6 +1,6 @@
 import { parseArgs } from "node:util";
 
-import { canonical, parse } from "@red-cup-engineering/json-codec-service";
+import { canonical, parse } from "@red-cup-engineering/json-engine";
 
 async function readStandardInput(standardInput) {
   const chunks = [];
