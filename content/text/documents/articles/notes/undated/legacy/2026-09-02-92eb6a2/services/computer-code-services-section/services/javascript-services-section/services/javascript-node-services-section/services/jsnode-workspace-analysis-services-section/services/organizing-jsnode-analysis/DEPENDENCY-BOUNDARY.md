@@ -4,8 +4,7 @@ This directory preserves existing source material relocated from the retired
 `@emsenn/organizing-with-jsnode` package.  It deliberately has no
 `package.json`: the only manifest at the source location describes the retired
 aggregate package and cannot truthfully be moved with this bounded material.
-Accordingly, this material makes no semiotic-voxel or inert-material identity
-claim.
+Accordingly, this material declares neither a package identity nor a capability relation.
 
 The relocated executable analysis closure is rooted at
 `src/organizing/workspaces/analysis/index.mts`.  Its runtime-local closure is
