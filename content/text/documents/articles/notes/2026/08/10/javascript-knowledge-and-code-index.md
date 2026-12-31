@@ -17,16 +17,15 @@ subjects:
 
 ## Authority
 
-This section is the single repository authority for code and knowledge whose
-subject is the JavaScript ecosystem. A service implemented in JavaScript but
-about another domain remains with that domain. Services that inspect,
-transform, package, install, publish, execute, or model JavaScript and Node.js
-material belong here.
+This section is the single repository authority for code and knowledge whose subject is the JavaScript ecosystem.
+A service implemented in JavaScript but about another domain remains with that domain.
+Services that inspect,
+transform, package, install, publish, execute, or model JavaScript and Node.js material belong here.
 
 ## Live code collected in this pass
 
-The prior `software-development-services-section` JavaScript and JSNode
-sections were merged without leaving duplicate live trees. This brought in:
+The prior `software-development-services-section` JavaScript and JSNode sections were merged without leaving duplicate live trees.
+This brought in:
 
 - JavaScript and JSNode observation, editing, function-movement, sandbox,
   synthesis, and mission-execution services;
@@ -38,18 +37,17 @@ sections were merged without leaving duplicate live trees. This brought in:
   server packages under `lib/vendored/`;
 - historical Node/TypeScript implementations under `lib/legacy/`.
 
-The former JavaScript and JSNode section manifests are retained in
-`lib/legacy/` as package-identity provenance; neither manifest is live.
+The former JavaScript and JSNode section manifests are retained in `lib/legacy/` as package-identity provenance;
+neither manifest is live.
 
-The existing `services/npm-services-section/` remains the internal authority
-for package manifests, packing, installation assays, release projection,
+The existing `services/npm-services-section/` remains the internal authority for package manifests, packing, installation assays, release projection,
 registry construction, registry reads, graphing, snapshots, cache recovery,
 and Verdaccio configuration.
 
 ## Current reading path
 
-Read `content/documents/articles/notes/` chronologically. The core local theory
-is:
+Read `content/documents/articles/notes/` chronologically.
+The core local theory is:
 
 1. `2026/06/14/2026-06-14-jsnode-content-computer.md`
 2. `2026/06/14/2026-06-14-jsnode-content-computer-build.md`
@@ -66,37 +64,30 @@ is:
 13. `2026/07/11/2026-07-11-guide-to-the-jsnode-sgadp-metroplat-development-loop.md`
 14. `2026/08/09/2026-08-09-note-on-normal-node-package-operations.md`
 
-The two 2026-06-22 Node.js-versus-Rust reports provide comparative runtime and
-memory-management context rather than local architectural authority.
+The two 2026-06-22 Node.js-versus-Rust reports provide comparative runtime and memory-management context rather than local architectural authority.
 
 ## Historical knowledge
 
 `content/documents/legacy/notes/` holds unique recovered working notes.
 `content/documents/legacy/research/` holds earlier npm coordination research.
-`content/documents/legacy/references/javascript-library/` is the most complete
-surviving historical JavaScript reference library. An exact nine-file subset
-formerly nested in the Emacs archive and exact duplicate Node.js feedback and
-Koios notes were removed during collation.
+`content/documents/legacy/references/javascript-library/` is the most complete surviving historical JavaScript reference library.
+An exact nine-file subset formerly nested in the Emacs archive and exact duplicate Node.js feedback and Koios notes were removed during collation.
 
-Historical package READMEs and licenses are retained as provenance, not as
-current operational guidance.
+Historical package READMEs and licenses are retained as provenance, not as current operational guidance.
 
 ## Repository-root coordination surfaces
 
-`/.npmrc`, `/package.json`, `/pnpm-workspace.yaml`, and
-the root lockfiles remain at repository root. Their location is operational:
-npm and pnpm discover configuration and workspace authority by walking parent
-directories. They are indexed here but must not be copied into this section or
-moved merely for topical colocation.
+`/.npmrc`, `/package.json`, `/pnpm-workspace.yaml`, and the root lockfiles remain at repository root.
+Their location is operational:
+npm and pnpm discover configuration and workspace authority by walking parent directories.
+They are indexed here but must not be copied into this section or moved merely for topical colocation.
 
 ## Classification boundary
 
-This pass did not move every repository application written in `.mjs` or
-`.mts`. Language of implementation alone does not make an application
-JavaScript-domain knowledge. The remaining strong filename search result
-outside this section is a `corporate-online--nodejs.txt` parser fixture inside
-a preserved historical corpus; it remains with the fixture that consumes it.
+This pass did not move every repository application written in `.mjs` or `.mts`.
+Language of implementation alone does not make an application JavaScript-domain knowledge.
+The remaining strong filename search result outside this section is a `corporate-online--nodejs.txt` parser fixture inside a preserved historical corpus;
+it remains with the fixture that consumes it.
 
-Generated `node_modules/` trees and ignored Verdaccio package storage were
-removed from the section. They are reproducible machine state rather than
-authored source or suitable training material.
+Generated `node_modules/` trees and ignored Verdaccio package storage were removed from the section.
+They are reproducible machine state rather than authored source or suitable training material.

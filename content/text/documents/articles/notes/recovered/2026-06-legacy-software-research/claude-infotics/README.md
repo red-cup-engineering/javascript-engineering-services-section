@@ -1,10 +1,10 @@
 # @emsenn/claude-infotics
 
-Red Cup Engineering's Claude capability, as an **application ON the
-[MetroPlat](../../../../../../src/apps/metroplat) platform** — not a standalone
-toolkit. Its Claude capabilities are authored as MetroPlat `Operation`s and
-composed with the platform operations it reuses; the platform **derives** the
-CLI, HTTP, and MCP faces from that one catalog. There is no hand-rolled `spawn`,
+Red Cup Engineering's Claude capability, as an **application ON the [MetroPlat](../../../../../../src/apps/metroplat) platform** —
+not a standalone toolkit.
+Its Claude capabilities are authored as MetroPlat `Operation`s and composed with the platform operations it reuses;
+the platform **derives** the CLI, HTTP, and MCP faces from that one catalog.
+There is no hand-rolled `spawn`,
 arg parser, or bin.
 
 ## Operations
@@ -24,16 +24,17 @@ Authored here (claude-specific, no platform home):
 | `claude-harness-apply` | Merge servers/hooks/permissions in, never clobbering (dry-run by default) | host filesystem write |
 | `claude-project-run` | A run/transcript → work items + token usage + cost | folds events; `--write` journals EAVT rows |
 
-Reused straight from the platform (genuinely downstream — zero re-implementation):
-`claude-session-status` / `claude-session-suit` / `claude-session-admit`
-(transcript reading), `claude-fleet` / `fleet-admit`, and
-`workspace-change-readout` (git change — the #15 impact change-half).
+Reused straight from the platform (genuinely downstream —
+zero re-implementation):
+`claude-session-status` / `claude-session-suit` / `claude-session-admit` (transcript reading), `claude-fleet` / `fleet-admit`, and `workspace-change-readout` (git change —
+the #15 impact change-half).
 
 ## Run
 
-No build — `.mts` runs directly on Node ≥ 22.18. Requires the MetroPlat
-submodule to be **built** (`pnpm run build` there); the app consumes its exported
-subpaths.
+No build —
+`.mts` runs directly on Node ≥ 22.18.
+Requires the MetroPlat submodule to be **built** (`pnpm run build` there);
+the app consumes its exported subpaths.
 
 ```sh
 # the platform derives this CLI from the catalog:
@@ -47,9 +48,8 @@ echo '{"id":"<session-uuid>"}' | node src/scripts/claude-infotics.mts claude-ses
 
 ### As an MCP server
 
-`claude-infotics-mcp` serves every operation as an MCP tool over stdio, so a
-Claude Code session can reach them. Tool calls route through the same governed
-dispatcher as the CLI (same capability authorization, same journal witness).
+`claude-infotics-mcp` serves every operation as an MCP tool over stdio, so a Claude Code session can reach them.
+Tool calls route through the same governed dispatcher as the CLI (same capability authorization, same journal witness).
 
 ```json
 { "mcpServers": { "claude-infotics": { "type": "stdio", "command": "node",
@@ -62,12 +62,11 @@ dispatcher as the CLI (same capability authorization, same journal witness).
 project whose sessions you want; left at the default (this package) the
 transcript operations find nothing and return `null`.
 
-Operations are capability-secured: the CLI runs under a `claude-infotics#*` grant
-to the local-operator subject (`src/authorization.mts`) — the platform's own
-object-capability model, the same way `infograph` is granted to subject `claude`.
+Operations are capability-secured:
+the CLI runs under a `claude-infotics#*` grant to the local-operator subject (`src/authorization.mts`) —
+the platform's own object-capability model, the same way `infograph` is granted to subject `claude`.
 
 - `pnpm check` — tsc, clean.
 - `pnpm test` — operation-logic unit tests (no network).
 
-Coverage vs. the decommissioned prior claude-harness packages is audited in
-[CAPABILITIES.md](CAPABILITIES.md).
+Coverage vs. the decommissioned prior claude-harness packages is audited in [CAPABILITIES.md](CAPABILITIES.md).

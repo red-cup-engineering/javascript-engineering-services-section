@@ -1,8 +1,8 @@
 # claude-infotics — capability coverage vs. prior claude-harness experiments
 
-The goal: **earn the right to delete every prior experimental claude-harness
-package** by proving `claude-infotics` (with MetroPlat upstream) meets-or-beats
-each of their capabilities. This file is the audit.
+The goal:
+**earn the right to delete every prior experimental claude-harness package** by proving `claude-infotics` (with MetroPlat upstream) meets-or-beats each of their capabilities.
+This file is the audit.
 
 Prior packages reviewed in full (source read, not skimmed):
 
@@ -20,10 +20,11 @@ Prior packages reviewed in full (source read, not skimmed):
 > CLI/HTTP/MCP faces are derived by the platform. The table below reads against
 > that architecture.
 
-Status legend: **PROVEN** (covered + exercised against reality), **COVERED**
-(covered + unit-tested), **SUPERSEDED** (MetroPlat or claude-infotics does it a
-better way), **DEAD** (only consumer is a retired stack; no live caller),
-**HOLD-OUT** (genuinely not yet covered — blocks deleting that specific module).
+Status legend:
+**PROVEN** (covered + exercised against reality), **COVERED** (covered + unit-tested), **SUPERSEDED** (MetroPlat or claude-infotics does it a better way), **DEAD** (only consumer is a retired stack;
+no live caller),
+**HOLD-OUT** (genuinely not yet covered —
+blocks deleting that specific module).
 
 ## Capability map
 
@@ -50,17 +51,19 @@ better way), **DEAD** (only consumer is a retired stack; no live caller),
 | 15d | Session computer: `impact` (changed → dependents) | cli `session/session.mts` + `@emsenn/computing/git` | `claude-impact` op → `readGitWorkspaceChange` + `readModuleTopology.importedBy` | **PROVEN** | found the real changed modules + their true reverse-dependency closure |
 | 15e | Session computer: `suggested commands` | cli `session/session.mts` | `claude-impact` → `suggestedCommands` | **PROVEN (BEATS)** | derived from the affected packages' real manifests, not guessed: suggested `check`+`test` and correctly withheld `build`, which this package does not declare |
 
-\* #12: if any live tool consumes the relational findings/work carriers, that
-consumer must be identified before deleting `events.mts`. I found none in the
-live tree, but I did not exhaustively prove absence.
+\* #12:
+if any live tool consumes the relational findings/work carriers, that consumer must be identified before deleting `events.mts`.
+I found none in the live tree,
+but I did not exhaustively prove absence.
 
 ## Deletion verdict
 
-**Standing rule (operator, this session): a capability with no consumer still
-gets implemented.** "Nothing uses it" is not a reason to drop it — if we delete
-code carrying capability X and claude-infotics lacks X, X is *lost*. Deletion is
-earned only when nothing is lost. Several rows above were previously marked DEAD
-on exactly that excuse and have been corrected to **OWED**.
+**Standing rule (operator, this session):
+a capability with no consumer still gets implemented.**
+"Nothing uses it" is not a reason to drop it —
+if we delete code carrying capability X and claude-infotics lacks X, X is *lost*.
+Deletion is earned only when nothing is lost.
+Several rows above were previously marked DEAD on exactly that excuse and have been corrected to **OWED**.
 
 **Deletion is NOT yet earned.** Outstanding:
 
@@ -71,15 +74,15 @@ on exactly that excuse and have been corrected to **OWED**.
   never called it.) The fact model it settled over is now built (#13a).
 - **#14 VS Code cockpit** — OWED, or retired by explicit decision.
 
-**Ready now** (nothing lost): the `claude` binary driver (#1–6), transcript
-reading (#7, with `--data-root`), live harness read/apply (#8), messages (#9,
-unexercised — no API key), and the entire session computer (#15a–e, each proven
-against reality).
+**Ready now** (nothing lost):
+the `claude` binary driver (#1–6), transcript reading (#7, with `--data-root`), live harness read/apply (#8), messages (#9,
+unexercised —
+no API key), and the entire session computer (#15a–e, each proven against reality).
 
-Two standing caveats: `claude-complete` (#9) has never been run (no
-`ANTHROPIC_API_KEY`); and for #12, no live consumer of the retired relational
-carriers was found, but absence was not exhaustively proven — which, per the
-rule above, does not license dropping the capability anyway.
+Two standing caveats:
+`claude-complete` (#9) has never been run (no `ANTHROPIC_API_KEY`);
+and for #12, no live consumer of the retired relational carriers was found, but absence was not exhaustively proven —
+which, per the rule above, does not license dropping the capability anyway.
 
 ## How to run the evidence
 

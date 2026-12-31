@@ -1,10 +1,7 @@
 # JavaScript Engineering Services Section
 
 <!-- 561-group-standards:badges:start -->
-[![Red Cup Engineering](https://img.shields.io/badge/561%20Group-Red%20Cup%20Engineering-c0392b)](https://github.com/red-cup-engineering)
-[![License: MIT](https://img.shields.io/badge/license-MIT-c0392b)](LICENSE)
-[![Indigenous data: CARE](https://img.shields.io/badge/Indigenous%20data-CARE-4b6f44)](https://github.com/red-cup-engineering/.github/blob/main/GOVERNANCE.md)
-[![Tips welcome](https://img.shields.io/badge/tips-welcome-d4a017)](https://github.com/561-group/.github/blob/main/TIPS.md)
+[![Red Cup Engineering](https://img.shields.io/badge/561%20Group-Red%20Cup%20Engineering-c0392b)](https://github.com/red-cup-engineering) [![License: MIT](https://img.shields.io/badge/license-MIT-c0392b)](LICENSE) [![Indigenous data: CARE](https://img.shields.io/badge/Indigenous%20data-CARE-4b6f44)](https://github.com/red-cup-engineering/.github/blob/main/GOVERNANCE.md) [![Tips welcome](https://img.shields.io/badge/tips-welcome-d4a017)](https://github.com/561-group/.github/blob/main/TIPS.md)
 <!-- 561-group-standards:badges:end -->
 
 This is Red Cup Engineering's source owner for reusable work **about the JavaScript ecosystem**: JavaScript and TypeScript source, Node.js and Deno, and package and workspace structure. A program merely *written in JavaScript* remains with the engineering section that owns its actual subject.
@@ -21,9 +18,9 @@ The [package manifest](package.json) defines the current exported interfaces and
 - `./project-capability-graph` projects package scripts and local source imports into an operations graph. It is a source observation, not a runtime-capability grant.
 - `./review-package` reviews an existing JavaScript package through the maintained reader.
 
-Run `npm ci` and `npm test` on Node.js 24 or later. The suites exercise
-the import lattice, package review, executable readiness, and capability
-graph against local fixtures. The source reader skips nested packages,
+Run `npm ci` and `npm test` on Node.js 24 or later.
+The suites exercise the import lattice, package review, executable readiness, and capability graph against local fixtures.
+The source reader skips nested packages,
 dependency folders, build output, and historical source.
 
 ## Subsection and supplier ownership
